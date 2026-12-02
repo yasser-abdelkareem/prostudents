@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الأنشطة المدرسية</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="activities">
+    <header class="topbar">
+        <div class="brand"><div class="logo">م</div><div><h2>مدرسة ملوي الثانوية بنين</h2><small>بوابة المدرسة الإلكترونية</small></div></div>
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        <nav id="navbar">
+            <a href="index.html">الرئيسية</a>
+            <a href="courses.html">المحاضرات</a>
+            <a href="students.html">الطلاب</a>
+            <a href="teachers.html">المعلمون</a>
+            <a href="attendance.html">الغياب والحضور</a>
+            <a class="active" href="activities.html">الأنشطة</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="page-title">
+            <span>🏆</span>
+            <h1>الأنشطة المدرسية</h1>
+            <p>نكتشف المواهب ونشجع الإبداع والمشاركة.</p>
+        </section>
+
+        <section class="panel">
+            <h2>إضافة نشاط جديد</h2>
+            <form id="activityForm" class="form-grid">
+                <input id="activityName" placeholder="اسم النشاط" required>
+                <select id="activityType" required>
+                    <option value="">نوع النشاط</option>
+                    <option>رياضي</option>
+                    <option>ثقافي</option>
+                    <option>فني</option>
+                    <option>علمي</option>
+                    <option>اجتماعي</option>
+                </select>
+                <input id="activityDate" type="date" required>
+                <textarea id="activityDescription" placeholder="وصف النشاط"></textarea>
+                <button class="btn" type="submit">إضافة النشاط</button>
+            </form>
+        </section>
+
+        <section class="section">
+            <div class="section-heading"><div><h2>فعاليات المدرسة</h2><p>الأنشطة والفعاليات المتاحة</p></div></div>
+            <div id="activitiesList" class="cards-grid"></div>
+        </section>
+
+        <section class="notice">
+            <span>⭐</span>
+            <div><h3>شارك وكن متميزاً</h3><p>الأنشطة المدرسية فرصة لاكتشاف مواهبك وتنمية مهاراتك والعمل الجماعي.</p></div>
+        </section>
+    </main>
+
+    <footer><p>جميع الحقوق محفوظة © مدرسة ملوي الثانوية بنين 2026</p></footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

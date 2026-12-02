@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المحاضرات والكورسات</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="courses">
+    <header class="topbar">
+        <div class="brand">
+            <div class="logo">م</div>
+            <div><h2>مدرسة ملوي الثانوية بنين</h2><small>بوابة التعليم الإلكتروني</small></div>
+        </div>
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        <nav id="navbar">
+            <a href="index.html">الرئيسية</a>
+            <a class="active" href="courses.html">المحاضرات</a>
+            <a href="students.html">الطلاب</a>
+            <a href="teachers.html">المعلمون</a>
+            <a href="attendance.html">الغياب والحضور</a>
+            <a href="activities.html">الأنشطة</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="page-title">
+            <span>📚</span>
+            <h1>المحاضرات والكورسات</h1>
+            <p>جميع المواد والمحاضرات التعليمية في مكان واحد.</p>
+        </section>
+
+        <section class="panel">
+            <h2>إضافة محاضرة جديدة</h2>
+            <form id="courseForm" class="form-grid">
+                <input id="courseName" placeholder="اسم المادة أو المحاضرة" required>
+                <input id="courseTeacher" placeholder="اسم المعلم" required>
+                <select id="courseGrade" required>
+                    <option value="">اختر الصف الدراسي</option>
+                    <option>الصف الأول الثانوي</option>
+                    <option>الصف الثاني الثانوي</option>
+                    <option>الصف الثالث الثانوي</option>
+                </select>
+                <input id="courseLink" type="url" placeholder="رابط المحاضرة (اختياري)">
+                <button class="btn" type="submit">إضافة المحاضرة</button>
+            </form>
+        </section>
+
+        <section class="section">
+            <div class="section-heading">
+                <div><h2>المحاضرات المتاحة</h2><p>ابحث عن المحاضرة التي تريدها</p></div>
+            </div>
+            <input id="courseSearch" class="search" placeholder="ابحث باسم المادة أو المعلم...">
+            <div id="coursesList" class="cards-grid"></div>
+        </section>
+    </main>
+
+    <footer><p>جميع الحقوق محفوظة © مدرسة ملوي الثانوية بنين 2026</p></footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

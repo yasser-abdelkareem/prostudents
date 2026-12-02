@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بنا | مدرسة ملوي الثانوية بنين</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+
+<header class="topbar">
+    <div class="brand">
+        <div class="logo">م</div>
+        <div>
+            <h2>مدرسة ملوي الثانوية بنين</h2>
+            <small>بوابة المدرسة الإلكترونية</small>
+        </div>
+    </div>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    <nav id="navbar">
+        <a href="index.html">الرئيسية</a>
+        <a href="courses.html">المحاضرات</a>
+        <a href="students.html">الطلاب</a>
+        <a href="teachers.html">المعلمون</a>
+        <a href="attendance.html">الغياب والحضور</a>
+        <a class="active" href="contact.html">اتصل بنا</a>
+    </nav>
+</header>
+
+<main class="container">
+    <section class="page-title">
+        <span>📞</span>
+        <h1>تواصل معنا</h1>
+        <p>يسعدنا استقبال استفساراتكم ومقترحاتكم.</p>
+    </section>
+
+    <section class="cards-grid">
+        <div class="info-card">
+            <span>🏫</span>
+            <h3>عنوان المدرسة</h3>
+            <p>ملوي - محافظة المنيا - مصر</p>
+        </div>
+
+        <div class="info-card">
+            <span>📧</span>
+            <h3>البريد الإلكتروني</h3>
+            <p>يمكن إضافة البريد الرسمي للمدرسة هنا.</p>
+        </div>
+
+        <div class="info-card">
+            <span>☎️</span>
+            <h3>رقم الهاتف</h3>
+            <p>يمكن إضافة رقم المدرسة الرسمي هنا.</p>
+        </div>
+    </section>
+
+    <section class="panel">
+        <h2>أرسل لنا رسالة</h2>
+        <form id="contactForm" class="form-grid">
+            <input id="contactName" placeholder="الاسم بالكامل" required>
+            <input id="contactEmail" type="email" placeholder="البريد الإلكتروني" required>
+            <input id="contactPhone" type="tel" placeholder="رقم الهاتف">
+            <select id="contactSubject" required>
+                <option value="">موضوع الرسالة</option>
+                <option>استفسار عن الطلاب</option>
+                <option>استفسار عن المعلمين</option>
+                <option>استفسار عن المحاضرات</option>
+                <option>شكوى أو مقترح</option>
+                <option>موضوع آخر</option>
+            </select>
+            <textarea id="contactMessage" placeholder="اكتب رسالتك هنا..." required></textarea>
+            <button class="btn" type="submit">إرسال الرسالة</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>جميع الحقوق محفوظة © مدرسة ملوي الثانوية بنين 2026</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

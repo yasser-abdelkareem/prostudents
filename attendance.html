@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الحضور والغياب</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="attendance">
+    <header class="topbar">
+        <div class="brand"><div class="logo">م</div><div><h2>مدرسة ملوي الثانوية بنين</h2><small>بوابة المدرسة الإلكترونية</small></div></div>
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        <nav id="navbar">
+            <a href="index.html">الرئيسية</a>
+            <a href="courses.html">المحاضرات</a>
+            <a href="students.html">الطلاب</a>
+            <a href="teachers.html">المعلمون</a>
+            <a class="active" href="attendance.html">الغياب والحضور</a>
+            <a href="activities.html">الأنشطة</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="page-title">
+            <span>📋</span>
+            <h1>متابعة الحضور والغياب</h1>
+            <p>تسجيل حالة حضور الطلاب ومتابعة سجلاتهم اليومية.</p>
+        </section>
+
+        <section class="panel">
+            <h2>تسجيل الحضور اليومي</h2>
+            <div class="form-grid">
+                <input type="date" id="attendanceDate">
+                <select id="attendanceGrade">
+                    <option value="">كل الصفوف</option>
+                    <option>الصف الأول الثانوي</option>
+                    <option>الصف الثاني الثانوي</option>
+                    <option>الصف الثالث الثانوي</option>
+                </select>
+                <input id="attendanceSearch" placeholder="ابحث عن طالب...">
+            </div>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>اسم الطالب</th><th>الصف</th><th>الحالة</th><th>حفظ</th></tr></thead>
+                    <tbody id="attendanceTable"></tbody>
+                </table>
+            </div>
+            <p class="hint">يجب تسجيل الطالب أولاً من صفحة الطلاب حتى يظهر هنا.</p>
+        </section>
+
+        <section class="section">
+            <div class="section-heading"><div><h2>سجل الحضور والغياب</h2><p>السجلات المحفوظة حسب التاريخ</p></div></div>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>التاريخ</th><th>اسم الطالب</th><th>الصف</th><th>الحالة</th></tr></thead>
+                    <tbody id="attendanceHistory"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer><p>جميع الحقوق محفوظة © مدرسة ملوي الثانوية بنين 2026</p></footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

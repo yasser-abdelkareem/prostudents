@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شؤون الطلاب</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="students">
+    <header class="topbar">
+        <div class="brand"><div class="logo">م</div><div><h2>مدرسة ملوي الثانوية بنين</h2><small>بوابة المدرسة الإلكترونية</small></div></div>
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        <nav id="navbar">
+            <a href="index.html">الرئيسية</a>
+            <a href="courses.html">المحاضرات</a>
+            <a class="active" href="students.html">الطلاب</a>
+            <a href="teachers.html">المعلمون</a>
+            <a href="attendance.html">الغياب والحضور</a>
+            <a href="activities.html">الأنشطة</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="page-title">
+            <span>👨‍🎓</span>
+            <h1>إدارة شؤون الطلاب</h1>
+            <p>إضافة بيانات الطلاب والبحث عنها وإدارتها.</p>
+        </section>
+
+        <section class="panel">
+            <h2>تسجيل طالب جديد</h2>
+            <form id="studentForm" class="form-grid">
+                <input id="studentName" placeholder="اسم الطالب بالكامل" required>
+                <input id="studentNumber" placeholder="رقم الجلوس أو الكود" required>
+                <select id="studentGrade" required>
+                    <option value="">اختر الصف</option>
+                    <option>الصف الأول الثانوي</option>
+                    <option>الصف الثاني الثانوي</option>
+                    <option>الصف الثالث الثانوي</option>
+                </select>
+                <input id="studentPhone" type="tel" placeholder="رقم الهاتف (اختياري)">
+                <button class="btn" type="submit">تسجيل الطالب</button>
+            </form>
+        </section>
+
+        <section class="section">
+            <div class="section-heading">
+                <div><h2>قائمة الطلاب</h2><p>بيانات الطلاب المسجلين</p></div>
+                <span class="counter" id="studentsTotal">0 طالب</span>
+            </div>
+            <input id="studentSearch" class="search" placeholder="ابحث بالاسم أو رقم الجلوس...">
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>الاسم</th><th>رقم الطالب</th><th>الصف</th><th>الهاتف</th><th>الإجراء</th></tr></thead>
+                    <tbody id="studentsTable"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer><p>جميع الحقوق محفوظة © مدرسة ملوي الثانوية بنين 2026</p></footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
